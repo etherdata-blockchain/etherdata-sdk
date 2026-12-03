@@ -11,7 +11,7 @@
     "docs": "typedoc --out docs/js /Users/sirily11/Desktop/etd/etherdata-sdk/sdk-dist/typescript"
   },
   "dependencies": {
-    "prettier": "^3.10.1"
+    "prettier": "^3.10.2"
   },
   "devDependencies": {
     "release-it": "^21.1.3",
